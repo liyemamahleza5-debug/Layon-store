@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LayON - Shop Smart, Live Better</title>
+  <style>
+    body { margin:0; font-family:Arial, sans-serif; background:#f9f9f9; }
+    header { background:#222; color:#fff; padding:15px; display:flex; align-items:center; justify-content:space-between; }
+    .logo { font-size:24px; font-weight:bold; display:flex; align-items:center; }
+    .logo span { margin-left:8px; font-size:18px; color:#ffcc00; }
+    nav input[type="text"] { width:300px; padding:8px; border-radius:4px; border:none; }
+    nav { display:flex; gap:20px; align-items:center; }
+    .hero { background:#ffcc00; padding:60px; text-align:center; }
+    .hero h1 { margin:0; font-size:40px; }
+    .hero p { font-size:18px; margin-top:10px; }
+    .products { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:20px; padding:40px; }
+    .product-card { background:#fff; padding:15px; border-radius:8px; box-shadow:0 2px 5px rgba(0,0,0,0.1); text-align:center; }
+    .product-card img { max-width:100%; height:auto; border-radius:4px; }
+    .product-card h3 { margin:10px 0; font-size:18px; }
+    .product-card p { color:#555; }
+    .product-card button { background:#222; color:#fff; border:none; padding:10px 15px; border-radius:4px; cursor:pointer; }
+    footer { background:#222; color:#fff; padding:20px; text-align:center; margin-top:40px; }
+    footer a { color:#ffcc00; margin:0 10px; text-decoration:none; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">L<span>🛒</span> LayON</div>
+  <nav>
+    <input type="text" placeholder="Search products...">
+    <div>Cart 🛍️</div>
+    <div>Account 👤</div>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>LayON</h1>
+  <p>Shop Smart, Live Better</p>
+</section>
+
+<section class="products">
+  <div class="product-card">
+    <img src="https://via.placeholder.com/200" alt="Product">
+    <h3>Smart Water Bottle</h3>
+    <p>$29.99</p>
+    <button>Add to Cart</button>
+  </div>
+  <div class="product-card">
+    <img src="https://via.placeholder.com/200" alt="Product">
+    <h3>LED Desk Lamp</h3>
+    <p>$39.99</p>
+    <button>Add to Cart</button>
+  </div>
+  <div class="product-card">
+    <img src="https://via.placeholder.com/200" alt="Product">
+    <h3>Posture Corrector</h3>
+    <p>$19.99</p>
+    <button>Add to Cart</button>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 LayON. All rights reserved.</p>
+  <a href="#">About Us</a> | <a href="#">Contact</a> | <a href="#">Returns</a>
+</footer>
+
+</body>
+</html>
